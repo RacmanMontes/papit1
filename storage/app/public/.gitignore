@@ -1,0 +1,33 @@
+*
+!.gitignore
+# Create .htaccess in storage/app/public
+cat > storage/app/public/.htaccess << 'EOF'
+Options +FollowSymLinks
+IndexIgnore */*
+RewriteEngine On
+
+# Allow access to all files
+<FilesMatch "\.(jpg|jpeg|png|gif|svg|ico|css|js)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Disable index viewing
+Options -Indexes
+EOF
+
+# Also create in public/storage for good measure
+cat > public/storage/.htaccess << 'EOF'
+Options +FollowSymLinks
+IndexIgnore */*
+RewriteEngine On
+
+# Allow access to all files
+<FilesMatch "\.(jpg|jpeg|png|gif|svg|ico|css|js)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Disable index viewing
+Options -Indexes
+EOF

@@ -1,0 +1,29 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#6810
+    [34mall[39m: [
+      [34;4mApp\Models\JobApplication[39;24m {#6808
+        [34mid[39m: [35m6[39m,
+        [34mjob_id[39m: [35m6[39m,
+        [34muser_id[39m: [35m3[39m,
+        [34mstatus[39m: "[32mpending[39m",
+        [34mcreated_at[39m: "[32m2025-12-30 12:30:51[39m",
+        [34mupdated_at[39m: "[32m2025-12-30 12:30:51[39m",
+      },
+      [34;4mApp\Models\JobApplication[39;24m {#6804
+        [34mid[39m: [35m11[39m,
+        [34mjob_id[39m: [35m6[39m,
+        [34muser_id[39m: [35m4[39m,
+        [34mstatus[39m: "[32mpending[39m",
+        [34mcreated_at[39m: "[32m2025-12-30 13:26:21[39m",
+        [34mupdated_at[39m: "[32m2025-12-30 13:26:21[39m",
+      },
+      [34;4mApp\Models\JobApplication[39;24m {#6803
+        [34mid[39m: [35m12[39m,
+        [34mjob_id[39m: [35m6[39m,
+        [34muser_id[39m: [35m5[39m,
+        [34mstatus[39m: "[32mpending[39m",
+        [34mcreated_at[39m: "[32m2025-12-30 13:28:34[39m",
+        [34mupdated_at[39m: "[32m2025-12-30 13:28:34[39m",
+      },
+    ],
+  }
+
